@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUTAS</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="map"></div>
+  <div id="intro" class="intro">
+  <h1>RUTAS</h1>
+  <p>Migraciones desde Canarias</p>
+  <span>Selecciona una especie para descubrir su ruta</span>
+</div>
+
+  <aside id="sidebar" class="sidebar">
+  <div class="brand">
+    <h1>RUTAS</h1>
+    <p>Migraciones desde Canarias</p>
+  </div>
+
+  <div class="layer-title">🌊 Mar</div>
+  <div id="species-list" class="species-list"></div>
+</aside>
+
+  <section id="species-card" class="species-card">
+
+    <img id="species-image" class="species-image" src="" alt="">
+
+    <div class="species-main">
+      <p id="species-type" class="species-type"></p>
+      <h1 id="species-name"></h1>
+      <p id="species-scientific" class="scientific"></p>
+      <p id="species-description" class="description"></p>
+    </div>
+
+    <div class="species-details">
+      <p><strong>🌍 Ruta</strong><br><span id="species-route"></span></p>
+      <p><strong>📅 Época</strong><br><span id="species-season"></span></p>
+      <p><strong>🍴 Alimentación</strong><br><span id="species-food"></span></p>
+      <p><strong>⭐ Curiosidad</strong><br><span id="species-curiosity"></span></p>
+
+      <div class="detail-box">
+    <div class="detail-title">📏 Distancia</div>
+    <div id="species-distance"></div>
+</div>
+
+      <a id="species-link" href="#" target="_blank">
+        Wikipedia ↗
+      </a>
+    </div>
+
+  </section>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>

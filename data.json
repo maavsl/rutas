@@ -1,0 +1,446 @@
+{
+  "species": [
+    {
+      "id": "loggerhead-turtle",
+      "type": "sea",
+      "sort": 1,
+      "status": "active",
+      "color": "#2dd4bf",
+      "emoji": "🐢",
+
+      "name": {
+        "es": "Tortuga boba",
+        "en": "Loggerhead turtle"
+      },
+
+      "scientific": "Caretta caretta",
+
+      "route": {
+        "es": "Atlántico occidental → Canarias → Costa africana → Mediterráneo",
+        "en": "Western Atlantic → Canary Islands → African Coast → Mediterranean"
+      },
+
+      "season": {
+        "es": "Todo el año",
+        "en": "Year-round"
+      },
+
+      "description": {
+        "es": "Aguas canarias: un punto clave para uno de los grandes viajeros del océano.",
+        "en": "Canary waters: a key stop for one of the ocean's greatest travellers."
+      },
+
+      "food": {
+        "es": "Medusas, cangrejos, moluscos y peces pequeños.",
+        "en": "Jellyfish, crabs, molluscs and small fish."
+      },
+
+      "distance": 8734,
+"milestones": [
+  {
+    "point": 5,
+    "km": 4700,
+    "label": "Canarias"
+  },
+  {
+    "point": 17,
+    "km": 8734,
+    "label": "Mediterráneo"
+  }
+],
+
+      "curiosity": {
+        "es": "Usa el campo magnético de la Tierra como un GPS natural.",
+        "en": "It uses the Earth's magnetic field like a natural GPS."
+      },
+
+      "link": "Caretta_caretta",
+
+"route_points": [
+  [-80.0, 26.0],
+  [-62.0, 27.0],
+  [-45.0, 28.0],
+  [-30.0, 28.5],
+  [-20.0, 28.8],
+  [-16.6, 28.3],
+  [-17.5, 26.0],
+  [-18.0, 23.5],
+  [-16.5, 21.5],
+  [-14.0, 22.5],
+ [-12.0, 25.0],
+[-11.5, 27.5],
+[-10.5, 30.5],
+[-9.5, 32.5],
+[-7.5, 34.5],
+[-4.0, 35.5],
+[1.0, 36.0],
+[3.0, 36.0]
+]
+    },
+
+    {
+      "id": "cory-shearwater",
+      "type": "air",
+      "sort": 2,
+      "status": "active",
+      "color": "#60a5fa",
+      "emoji": "🐦",
+
+      "name": {
+        "es": "Pardela cenicienta",
+        "en": "Cory's shearwater"
+      },
+
+      "scientific": "Calonectris borealis",
+
+      "route": {
+        "es": "Canarias → Atlántico Sur → Sudáfrica → Atlántico Norte → Canarias",
+        "en": "Canary Islands → South Atlantic → South Africa → North Atlantic → Canary Islands"
+      },
+
+      "season": {
+        "es": "Primavera – otoño",
+        "en": "Spring – autumn"
+      },
+
+      "description": {
+        "es": "Un ave marina que cría en Canarias y recorre el Atlántico aprovechando los vientos oceánicos.",
+        "en": "A seabird that breeds in the Canary Islands and crosses the Atlantic using ocean winds."
+      },
+
+      "food": {
+        "es": "Peces pequeños, calamares y crustáceos.",
+        "en": "Small fish, squid and crustaceans."
+      },
+
+      "distance": 30000,
+
+      "milestones": [
+        {
+          "point": 0,
+          "km": 0,
+          "label": "Canarias"
+        },
+        {
+          "point": 8,
+          "km": 15000,
+          "label": "Sudáfrica"
+        },
+        {
+          "point": 16,
+          "km": 30000,
+          "label": "Canarias"
+        }
+      ],
+
+      "curiosity": {
+        "es": "Puede recorrer más de 30.000 km al año casi sin batir las alas.",
+        "en": "It can travel more than 30,000 km a year while barely flapping its wings."
+      },
+
+      "link": "Calonectris_borealis",
+
+      "route_points": [
+        [-16.6, 28.3],
+        [-18.5, 24.0],
+        [-20.0, 18.0],
+        [-18.0, 10.0],
+        [-12.0, 2.0],
+        [-5.0, -8.0],
+        [5.0, -18.0],
+        [12.0, -28.0],
+        [18.0, -34.0],
+        [5.0, -38.0],
+        [-15.0, -35.0],
+        [-30.0, -25.0],
+        [-35.0, -10.0],
+        [-32.0, 5.0],
+        [-25.0, 18.0],
+        [-20.0, 25.0],
+        [-16.6, 28.3]
+]
+    },
+
+    {
+  "id": "humpback-whale",
+  "type": "sea",
+  "sort": 3,
+  "status": "active",
+  "color": "#38bdf8",
+  "emoji": "🐋",
+
+  "name": {
+    "es": "Ballena jorobada",
+    "en": "Humpback whale"
+  },
+
+  "scientific": "Megaptera novaeangliae",
+
+  "route": {
+    "es": "Islandia → Canarias → Cabo Verde → Golfo de Guinea",
+    "en": "Iceland → Canary Islands → Cape Verde → Gulf of Guinea"
+  },
+
+  "season": {
+    "es": "Invierno",
+    "en": "Winter"
+  },
+
+  "description": {
+    "es": "Cada invierno algunas poblaciones atraviesan las aguas canarias durante una de las migraciones más largas del planeta.",
+    "en": "Every winter some populations cross Canary waters during one of Earth's longest migrations."
+  },
+
+  "food": {
+    "es": "Krill y pequeños peces.",
+    "en": "Krill and small fish."
+  },
+
+  "distance": 9800,
+
+  "milestones": [
+    {
+      "point": 5,
+      "km": 4200,
+      "label": "Canarias"
+    },
+    {
+      "point": 10,
+      "km": 9800,
+      "label": "África occidental"
+    }
+  ],
+
+  "curiosity": {
+    "es": "Los machos pueden cantar durante más de 20 minutos seguidos y repetir la misma melodía durante semanas.",
+    "en": "Males can sing for over 20 minutes and repeat the same melody for weeks."
+  },
+
+  "link": "Megaptera_novaeangliae",
+
+  "route_points": [
+    [-20.0, 64.5],
+    [-18.0, 58.0],
+    [-17.0, 50.0],
+    [-16.8, 42.0],
+    [-16.6, 34.0],
+    [-16.6, 28.3],
+    [-18.0, 22.0],
+    [-22.0, 17.0],
+    [-20.0, 12.0],
+    [-14.0, 7.0],
+    [-5.0, 2.0]
+  ]
+},
+{
+  "id": "sperm-whale",
+  "type": "sea",
+  "sort": 4,
+  "status": "active",
+  "color": "#2563eb",
+  "emoji": "🐋",
+
+  "name": {
+    "es": "Cachalote",
+    "en": "Sperm whale"
+  },
+
+  "scientific": "Physeter macrocephalus",
+
+  "route": {
+    "es": "Azores → Madeira → Canarias → Cabo Verde",
+    "en": "Azores → Madeira → Canary Islands → Cape Verde"
+  },
+
+  "season": {
+    "es": "Todo el año",
+    "en": "Year-round"
+  },
+
+  "description": {
+    "es": "El mayor depredador dentado del planeta encuentra en Canarias uno de los mejores lugares del mundo para alimentarse y criar.",
+    "en": "The world's largest toothed predator finds one of its best feeding and breeding areas in the Canary Islands."
+  },
+
+  "food": {
+    "es": "Calamares gigantes, pulpos y peces de profundidad.",
+    "en": "Giant squid, octopus and deep-sea fish."
+  },
+
+  "distance": 4200,
+
+  "milestones": [
+    {
+      "point": 4,
+      "km": 2200,
+      "label": "Canarias"
+    },
+    {
+      "point": 8,
+      "km": 4200,
+      "label": "Cabo Verde"
+    }
+  ],
+
+  "curiosity": {
+    "es": "Puede sumergirse durante más de una hora y alcanzar profundidades cercanas a los 2.000 metros.",
+    "en": "It can dive for over an hour and reach depths close to 2,000 metres."
+  },
+
+  "link": "Physeter_macrocephalus",
+
+  "route_points": [
+    [-28.5, 38.5],
+    [-25.0, 36.0],
+    [-21.0, 34.0],
+    [-18.0, 31.0],
+    [-16.6, 28.3],
+    [-17.5, 24.0],
+    [-20.0, 20.0],
+    [-23.0, 17.0],
+    [-24.0, 15.0]
+  ]
+},
+{
+  "id": "bluefin-tuna",
+  "type": "sea",
+  "sort": 5,
+  "status": "active",
+  "color": "#2563eb",
+  "emoji": "🐟",
+
+  "name": {
+    "es": "Atún rojo",
+    "en": "Atlantic bluefin tuna"
+  },
+
+  "scientific": "Thunnus thynnus",
+
+  "route": {
+    "es": "Atlántico occidental → Canarias → Estrecho de Gibraltar → Mediterráneo",
+    "en": "Western Atlantic → Canary Islands → Strait of Gibraltar → Mediterranean"
+  },
+
+  "season": {
+    "es": "Primavera",
+    "en": "Spring"
+  },
+
+  "description": {
+    "es": "Uno de los peces más rápidos del planeta atraviesa Canarias camino del Mediterráneo, donde realiza su puesta.",
+    "en": "One of the fastest fish on Earth passes the Canary Islands on its way to the Mediterranean to spawn."
+  },
+
+  "food": {
+    "es": "Caballas, sardinas, boquerones, cefalópodos y crustáceos.",
+    "en": "Mackerel, sardines, anchovies, squid and crustaceans."
+  },
+
+  "distance": 7600,
+
+  "milestones": [
+    {
+      "point": 5,
+      "km": 4200,
+      "label": "Canarias"
+    },
+    {
+      "point": 10,
+      "km": 7600,
+      "label": "Mediterráneo"
+    }
+  ],
+
+  "curiosity": {
+    "es": "Puede superar los 70 km/h y recorrer miles de kilómetros siguiendo bancos de peces y corrientes oceánicas.",
+    "en": "It can exceed 70 km/h and travel thousands of kilometres following fish schools and ocean currents."
+  },
+
+  "link": "Thunnus_thynnus",
+
+  "route_points": [
+    [-75.0, 35.0],
+    [-60.0, 34.0],
+    [-45.0, 33.5],
+    [-30.0, 31.5],
+    [-20.0, 29.5],
+    [-16.6, 28.3],
+    [-12.5, 31.0],
+    [-9.5, 34.0],
+    [-6.0, 35.5],
+    [-2.0, 36.0],
+    [4.0, 39.0]
+  ]
+},
+{
+  "id": "whale-shark",
+  "type": "sea",
+  "sort": 6,
+  "status": "active",
+  "color": "#0ea5e9",
+  "emoji": "🦈",
+
+  "name": {
+    "es": "Tiburón ballena",
+    "en": "Whale shark"
+  },
+
+  "scientific": "Rhincodon typus",
+
+  "route": {
+    "es": "Golfo de Guinea → Canarias → Madeira → Azores",
+    "en": "Gulf of Guinea → Canary Islands → Madeira → Azores"
+  },
+
+  "season": {
+    "es": "Verano – otoño",
+    "en": "Summer – autumn"
+  },
+
+  "description": {
+    "es": "El pez más grande del planeta visita ocasionalmente las aguas canarias siguiendo aguas cálidas y zonas ricas en plancton.",
+    "en": "The world's largest fish occasionally reaches Canary waters following warm currents and plankton-rich areas."
+  },
+
+  "food": {
+    "es": "Plancton, pequeños peces y larvas.",
+    "en": "Plankton, small fish and larvae."
+  },
+
+  "distance": 5600,
+
+  "milestones": [
+    {
+      "point": 4,
+      "km": 2400,
+      "label": "Canarias"
+    },
+    {
+      "point": 8,
+      "km": 5600,
+      "label": "Azores"
+    }
+  ],
+
+  "curiosity": {
+    "es": "Puede superar los 12 metros de longitud y, a pesar de su tamaño, se alimenta filtrando diminutos organismos.",
+    "en": "It can exceed 12 metres in length and, despite its size, feeds by filtering tiny organisms."
+  },
+
+  "link": "Rhincodon_typus",
+
+  "route_points": [
+    [-4.0, 4.0],
+    [-8.0, 10.0],
+    [-12.0, 18.0],
+    [-15.0, 24.0],
+    [-16.6, 28.3],
+    [-17.0, 31.5],
+    [-18.0, 34.0],
+    [-22.0, 37.0],
+    [-28.0, 38.5]
+    ]
+    }
+
+  ]
+}
